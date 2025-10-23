@@ -1,0 +1,17 @@
+Tabella per memorizzare tutti i dati delle auto usate messe in vendita da un concessionario 
+
+USED-CARS 
+
+ID             -- INT         -- UNIQUE, NOTNULL, AUTOINCREMENT       --PRIMARY KEY
+BRAND          -- VARCHAR(100) -- NOTNULL
+MODEL          -- VARCHAR(100) -- NOTNULL
+YEAR           -- YEAR          -- NULL
+ENGINE         -- VARCHAR(50)   -- NULL
+FUEL_TYPE      -- VARCHAR(20)   -- NOTNULL
+TRANSMISSION   -- VARCHAR(20)   -- NULL
+MILEAGE        -- INT           -- NOTNULL
+COLOR          -- VARCHAR(50)   -- NULL
+LICENSE_PLATE  -- CHAR(10)      -- NOTNULL --- INDEX
+PRICE          -- DECIMAL(10,2) -- NOTNULL
+CONDITION      -- VARCHAR(50)   -- NULL
+PREVIOUS_OWNERS-- SMALLINT      -- NULL
